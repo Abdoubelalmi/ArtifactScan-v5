@@ -1,0 +1,4 @@
+﻿RecordNumber,EventId,TimeCreated,Channel,Computer,Description,source
+1,4624,2024-03-15 00:00:00,Security,DESKTOP-7HK2P01,Logon. SubjectUserName: jdupont LogonType: 2,evtxecmd
+2,4688,2024-03-15 08:12:00,Security,DESKTOP-7HK2P01,Process created. NewProcessName: winword.exe CommandLine: winword.exe malicious_invoice.docm,evtxecmd
+3,4688,2024-03-15 08:12:04,Security,DESKTOP-7HK2P01,Process created. NewProcessName: cmd.exe ParentProcessName: explorer.exe ParentProcessId: 2884,evtxecmd

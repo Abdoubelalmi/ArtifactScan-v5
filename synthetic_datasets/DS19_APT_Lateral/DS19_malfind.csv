@@ -1,0 +1,3 @@
+﻿PID,Process,Start,End,Protection,Flags,Hexdump,Description,source
+3648,svchost.exe,0x1e00000,0x1e0ffff,PAGE_EXECUTE_READWRITE,PrivateMemory,4d5a90000300000004000000ffff0000b8000000,MZ header PE image PAGE_EXECUTE_READWRITE private memory region,malfind
+3648,svchost.exe,0x2a00000,0x2a0ffff,PAGE_EXECUTE_READWRITE,PrivateMemory,fc4883e4f0e8c000000041514150525157,PAGE_EXECUTE_READWRITE cld stager shellcode private anonymous memory,malfind

@@ -1,0 +1,6 @@
+﻿ControlSet,LastModified,Executed,Path,source
+ControlSet001,2024-03-12 08:00:00,True,C:\Windows\System32\svchost.exe,shimcache
+ControlSet001,2024-03-14 08:00:00,True,C:\Windows\System32\cmd.exe,shimcache
+ControlSet001,2024-03-15 08:30:00,True,C:\Users\mhussein\AppData\Local\Temp\wipe_tool.exe,shimcache
+ControlSet001,2024-03-15 09:00:00,True,C:\Users\mhussein\AppData\Local\Temp\eraser.exe,shimcache
+ControlSet001,2024-03-13 08:00:00,True,C:\Program Files\7-Zip\7z.exe,shimcache

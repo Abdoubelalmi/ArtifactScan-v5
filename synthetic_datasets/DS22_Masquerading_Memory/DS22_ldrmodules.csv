@@ -1,0 +1,5 @@
+﻿PID,Process,Base,MappedPath,in_load,in_init,in_mem,description,source
+588,lsass.exe,0x7ffb2e400000,C:\Windows\System32\ntdll.dll,True,True,True,,ldrmodules
+588,lsass.exe,0x7ffb2c200000,C:\Windows\System32\kernel32.dll,True,True,True,,ldrmodules
+588,lsass.exe,0x2c00000,,False,False,True,in_load=False in_init=False in_mem=True,ldrmodules
+788,svchost.exe,0x7ffb2e400000,C:\Windows\System32\ntdll.dll,True,True,True,,ldrmodules

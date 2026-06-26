@@ -1,0 +1,3 @@
+﻿EntryNumber,InUse,ParentPath,FileName,Extension,FileSize,IsDirectory,HasAds,IsAds,SI<FN,uSecZeros,Copied,Created0x10,LastModified0x10,Created0x30,LastModified0x30,LastAccess0x10,source
+38,True,C:\Windows\System32,svchost.exe,exe,46080,False,False,False,False,False,False,2024-03-07 20:00:00,2024-03-12 08:00:00,2024-03-07 20:00:00,2024-03-12 08:00:00,2024-03-15 07:00:00,mftecmd
+39,True,C:\Windows\System32,cmd.exe,exe,31744,False,False,False,False,False,False,2024-03-07 20:00:00,2024-03-12 08:00:00,2024-03-07 20:00:00,2024-03-12 08:00:00,2024-03-15 06:00:00,mftecmd

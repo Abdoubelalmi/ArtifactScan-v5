@@ -1,0 +1,7 @@
+﻿HivePath,KeyPath,ValueName,ValueData,LastWriteTimestamp,source
+NTUSER.DAT,Software\Microsoft\Windows\CurrentVersion\Run,,C:\ProgramData\Microsoft\Windows\WinDefend\wdhelper.exe,2024-03-15 08:05:00,regedit
+SYSTEM,CurrentControlSet\Services\WinDefSvc,ImagePath,C:\ProgramData\Microsoft\Security\wdssvc.exe,2024-03-15 08:03:00,regedit
+SYSTEM,CurrentControlSet\Services\WinDefSvc,Start,2,2024-03-15 08:03:00,regedit
+SYSTEM,CurrentControlSet\Services\wuauserv,ImagePath,%SystemRoot%\system32\svchost.exe -k netsvcs,2024-03-07 20:00:00,regedit
+SYSTEM,CurrentControlSet\Services\EvilSvc,ImagePath,C:\ProgramData\Microsoft\Security\evilsvc.exe,2024-03-15 08:10:00,regedit
+SOFTWARE,Microsoft\Windows\CurrentVersion\Run,SecurityHealth,C:\Windows\system32\SecurityHealthSystray.exe,2024-03-12 08:00:00,regedit

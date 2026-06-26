@@ -1,0 +1,13 @@
+﻿PID,PPID,ImageFileName,CreateTime,ExitTime,source
+4,0,System,2024-03-12 08:00:00,,pslist
+316,4,smss.exe,2024-03-12 08:00:00,,pslist
+420,316,csrss.exe,2024-03-12 08:00:00,,pslist
+512,316,wininit.exe,2024-03-12 08:00:00,,pslist
+580,512,services.exe,2024-03-12 08:00:00,,pslist
+588,512,lsass.exe,2024-03-12 08:00:00,,pslist
+788,580,svchost.exe,2024-03-12 08:00:00,,pslist
+2884,2348,explorer.exe,2024-03-15 00:02:00,,pslist
+3204,2884,winword.exe,2024-03-15 08:12:00,,pslist
+3512,9999,cmd.exe,2024-03-15 08:12:04,,pslist
+3648,580,svchost.exe,2024-03-15 08:13:00,,pslist
+3712,3512,cs_beacon.exe,2024-03-15 08:14:00,,pslist

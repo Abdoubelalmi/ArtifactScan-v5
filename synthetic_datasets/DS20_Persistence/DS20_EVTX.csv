@@ -1,0 +1,4 @@
+﻿RecordNumber,EventId,TimeCreated,Channel,Computer,Description,source
+1,4624,2024-03-15 00:00:00,Security,WORKSTATION-ALI,Logon. SubjectUserName: alice,evtxecmd
+2,7045,2024-03-12 08:00:00,System,WORKSTATION-ALI,A service was installed. Service Name: wuauserv Service File Name: %SystemRoot%\system32\svchost.exe AccountName: LocalSystem,evtxecmd
+3,7045,2024-03-15 08:10:00,System,WORKSTATION-ALI,A service was installed. Service Name: EvilSvc Service File Name: C:\Windows\System32\evilsvc.exe AccountName: LocalSystem,evtxecmd

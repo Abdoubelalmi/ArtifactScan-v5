@@ -1,0 +1,7 @@
+﻿RecordNumber,EventId,TimeCreated,Channel,Computer,Description,source
+1,4624,2024-03-15 00:00:00,Security,SERVER-2K19,Logon. SubjectUserName: mhussein,evtxecmd
+2,4688,2024-03-15 06:00:00,Security,SERVER-2K19,Process created. NewProcessName: svchost.exe,evtxecmd
+3,4688,2024-03-15 07:00:00,Security,SERVER-2K19,Process created. NewProcessName: notepad.exe,evtxecmd
+4,4624,2024-03-15 11:35:00,Security,SERVER-2K19,Logon. SubjectUserName: mhussein,evtxecmd
+5,4688,2024-03-15 11:36:00,Security,SERVER-2K19,Process created. NewProcessName: cmd.exe,evtxecmd
+6,1102,2024-03-15 11:40:00,Security,SERVER-2K19,Audit log cleared. SubjectUserName: mhussein,evtxecmd

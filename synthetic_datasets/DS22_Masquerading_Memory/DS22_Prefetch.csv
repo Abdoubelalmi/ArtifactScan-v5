@@ -1,0 +1,4 @@
+﻿FileName,RunCount,LastRun,Path,source
+SVCHOST.EXE,3,2024-03-15 08:05:00,C:\Users\Administrator\AppData\Local\Temp\svchost.exe,pecmd
+LSASS.EXE,1,2024-03-12 08:00:00,C:\Windows\System32\lsass.exe,pecmd
+CMD.EXE,8,2024-03-15 06:00:00,C:\Windows\System32\cmd.exe,pecmd

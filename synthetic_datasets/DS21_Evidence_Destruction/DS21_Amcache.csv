@@ -1,0 +1,4 @@
+﻿ProgramName,FileEntryDate,FullPath,SHA1,source
+svchost.exe,2024-03-12 08:00:00,C:\Windows\System32\svchost.exe,aabbccdd11223344aabbccdd11223344aabbccdd,amcacheparser
+cmd.exe,2024-03-12 08:00:00,C:\Windows\System32\cmd.exe,11223344aabbccdd11223344aabbccdd11223344,amcacheparser
+7z.exe,2024-03-13 06:00:00,C:\Program Files\7-Zip\7z.exe,ccddee11223344aabbccdd11223344aabbccddee,amcacheparser

@@ -1,0 +1,6 @@
+﻿EntryNumber,InUse,ParentPath,FileName,Extension,FileSize,IsDirectory,HasAds,IsAds,SI<FN,uSecZeros,Copied,Created0x10,LastModified0x10,Created0x30,LastModified0x30,LastAccess0x10,source
+5,True,C:,Windows,,0,True,False,False,False,False,False,2023-06-12 14:22:00,2023-06-12 14:22:00,2023-06-12 14:22:00,2023-06-12 14:22:00,2024-03-15 07:00:00,mftecmd
+190,True,C:\Windows\System32,sethc.exe,exe,311296,False,False,False,False,False,False,2024-03-07 20:00:00,2024-03-07 20:00:00,2024-03-07 20:00:00,2024-03-07 20:00:00,2024-03-14 02:00:00,mftecmd
+235,True,C:\Windows,sethc.exe,exe,31744,False,False,False,True,True,False,2019-08-15 11:30:00,2019-08-15 11:30:00,2024-03-15 08:02:00,2024-03-15 08:02:00,2024-03-15 08:05:00,mftecmd
+240,True,C:\ProgramData\Microsoft,mssvc32.exe,exe,73728,False,False,False,True,True,False,1991-03-22 00:00:00,1991-03-22 00:00:00,2024-03-15 08:01:00,2024-03-15 08:01:00,2024-03-15 08:03:00,mftecmd
+241,True,C:\Windows\System32,lsass.exe,exe,64000,False,False,False,False,False,False,2024-03-07 20:00:00,2024-03-12 08:00:00,2024-03-07 20:00:00,2024-03-12 08:00:00,2024-03-15 07:00:00,mftecmd

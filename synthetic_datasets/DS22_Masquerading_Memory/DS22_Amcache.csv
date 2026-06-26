@@ -1,0 +1,3 @@
+﻿ProgramName,FileEntryDate,FullPath,SHA1,source
+sethc.exe,2024-03-15 08:02:00,C:\Windows\sethc.exe,deadbeef11223344aabbccdd11223344deadbeef,amcacheparser
+lsass.exe,2024-03-07 20:00:00,C:\Windows\System32\lsass.exe,aabbccdd11223344aabbccdd11223344aabbccdd,amcacheparser
